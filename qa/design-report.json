@@ -1,0 +1,27 @@
+{
+  "contrast": [
+    {
+      "pair": "Body text",
+      "foreground": "#19352e",
+      "background": "#f7f4ed",
+      "ratio": 12.02,
+      "aa_normal_text": true
+    },
+    {
+      "pair": "Secondary text",
+      "foreground": "#52635b",
+      "background": "#f7f4ed",
+      "ratio": 5.8,
+      "aa_normal_text": true
+    },
+    {
+      "pair": "Accent button text",
+      "foreground": "#ffffff",
+      "background": "#315747",
+      "ratio": 8.12,
+      "aa_normal_text": true
+    }
+  ],
+  "scope": "Main text and primary button pairs only; not a complete accessibility audit.",
+  "artwork": "Original SVG/CSS, no external requests or fonts."
+}

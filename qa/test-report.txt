@@ -1,0 +1,14 @@
+✔ validation rejects invalid types, enum and bounded fields (0.584167ms)
+✔ acknowledges persisted enquiries; concurrent requests survive (31.65425ms)
+✔ rejects malformed JSON, foreign origin, media type and oversized input (12.16825ms)
+✔ returns failure rather than success when storage is unwritable (2.880959ms)
+✔ serves independent local assets and health endpoint (21.401791ms)
+✔ does not serve private files or unsupported methods (15.681916ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 111.432625

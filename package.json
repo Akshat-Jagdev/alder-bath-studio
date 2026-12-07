@@ -1,0 +1,16 @@
+{
+  "name": "alder-bath-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Akshat Jagdev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node app.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "screenshots": "node tools/verify.mjs"
+  }
+}

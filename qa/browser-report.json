@@ -1,0 +1,43 @@
+{
+  "project": "alder-bath-studio",
+  "checkedAt": "2026-12-07T12:44:16.873Z",
+  "node": "v24.19.0",
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "checks": [
+    {
+      "name": "layout and images at 1440px",
+      "result": "passed"
+    },
+    {
+      "name": "layout and images at 768px",
+      "result": "passed"
+    },
+    {
+      "name": "layout and images at 390px",
+      "result": "passed"
+    },
+    {
+      "name": "form fields have accessible labels",
+      "result": "passed"
+    },
+    {
+      "name": "invalid enquiry exposes field errors",
+      "result": "passed"
+    },
+    {
+      "name": "valid enquiry persisted and local-only receipt shown",
+      "result": "passed"
+    },
+    {
+      "name": "no browser runtime exceptions",
+      "result": "passed"
+    }
+  ],
+  "screenshots": [
+    "desktop.png",
+    "mobile.png",
+    "interaction.png",
+    "full-page.png"
+  ],
+  "note": "Local synthetic demo verification. Not a production/security/performance certification."
+}
